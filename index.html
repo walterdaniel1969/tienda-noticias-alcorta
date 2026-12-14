@@ -11,6 +11,11 @@
 <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+<div id="preloader"><div class="pre-logo">Dato<span>Y</span>Pico</div><div class="pre-barra"><i></i></div></div>
+<div class="orbe orbe1"></div><div class="orbe orbe2"></div><div class="orbe orbe3"></div>
+<div class="grano"></div>
+<div id="cursor"></div>
+
 <header class="top">
   <div class="logo">Dato<span>Y</span>Pico</div>
   <div class="top-sub">Recomendados</div>
@@ -18,10 +23,20 @@
 </header>
 
 <section class="hero">
-  <h1>Lo que recomendamos,<br>sin vueltas.</h1>
-  <p>Ofertas y productos elegidos uno por uno. Comprás en Mercado Libre, con envío a todo el país y compra protegida.</p>
-  <input id="buscador" type="search" placeholder="Buscar un producto…" autocomplete="off">
+  <p class="hero-kicker reveal">Ofertas · Recomendados · Merch propio</p>
+  <h1><span class="linea"><span>LO QUE</span></span><span class="linea"><span class="amarillo">RECOMENDAMOS,</span></span><span class="linea"><span>SIN VUELTAS.</span></span></h1>
+  <p class="hero-sub reveal">Productos elegidos uno por uno. Comprás en Mercado Libre, con envío a todo el país y compra protegida.</p>
+  <div class="buscador-wrap reveal">
+    <input id="buscador" type="search" placeholder="Buscar un producto…" autocomplete="off">
+  </div>
+  <div class="hero-stats reveal">
+    <div><strong data-count="100">0</strong><small>% compra protegida</small></div>
+    <div><strong data-count="24">0</strong><small>h ofertas nuevas</small></div>
+    <div><strong>★</strong><small>elegidos a mano</small></div>
+  </div>
 </section>
+
+<div class="marquee"><div class="marquee-track" id="marquee"></div></div>
 
 <nav id="categorias" class="categorias"></nav>
 
@@ -37,12 +52,22 @@
 <main id="grilla" class="grilla"></main>
 <p id="vacio" class="vacio" hidden>No hay productos para mostrar. Probá con otra búsqueda.</p>
 
+<section class="cta">
+  <h2>¿Buscás algo puntual?</h2>
+  <p>Pedilo por WhatsApp y te lo encontramos al mejor precio.</p>
+  <a class="cta-btn" href="https://wa.me/5493465533243" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+</section>
+
 <footer>
-  <p><strong>DatoYPico · Recomendados</strong></p>
+  <div class="footer-logo">Dato<span>Y</span>Pico</div>
   <p>Los enlaces de compra llevan a Mercado Libre. Los precios pueden variar en la publicación original.</p>
-  <a class="wa" href="https://wa.me/5493465533243" target="_blank" rel="noopener">Consultas por WhatsApp</a>
 </footer>
 
+<div id="toast"></div>
+
+<script src="lib/gsap.js"></script>
+<script src="lib/scroll.js"></script>
+<script src="lib/lenis.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

@@ -94,7 +94,7 @@ function render() {
     render();
   });
   grilla.querySelectorAll("[data-share]").forEach(b => b.onclick = async () => {
-    const datos = { title: b.dataset.share, text: b.dataset.share + " — recomendado por DatoYPico", url: b.dataset.link };
+    const datos = { title: b.dataset.share, text: b.dataset.share + " — recomendado por Noticias Alcorta y Zona", url: b.dataset.link };
     if (navigator.share) { try { await navigator.share(datos); } catch (e) {} }
     else window.open("https://wa.me/?text=" + encodeURIComponent(datos.text + " " + datos.url), "_blank");
   });

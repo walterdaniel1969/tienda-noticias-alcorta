@@ -8,7 +8,7 @@ body{background:var(--fondo);color:var(--texto);font-family:system-ui,-apple-sys
 /* Preloader */
 #preloader{position:fixed;inset:0;background:#080a0f;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .6s,visibility .6s}
 #preloader.listo{opacity:0;visibility:hidden;pointer-events:none}
-.pre-logo{font-family:Anton;font-size:52px;letter-spacing:1px;animation:pulso 1s ease-in-out infinite alternate}
+.pre-logo{font-family:Anton;font-size:40px;text-align:center;padding:0 16px;letter-spacing:1px;animation:pulso 1s ease-in-out infinite alternate}
 .pre-logo span{color:var(--acento)}
 .pre-barra{width:180px;height:4px;background:#1c2331;border-radius:99px;overflow:hidden}
 .pre-barra i{display:block;height:100%;width:40%;background:var(--acento);border-radius:99px;animation:carga 1s ease-in-out infinite}
@@ -100,7 +100,7 @@ body{background:var(--fondo);color:var(--texto);font-family:system-ui,-apple-sys
 .cta-btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 18px 38px rgba(0,200,83,.35)}
 
 footer{position:relative;z-index:2;border-top:1px solid var(--borde);padding:44px 20px;text-align:center;color:var(--suave);display:grid;gap:12px;justify-items:center}
-.footer-logo{font-family:Anton;font-size:40px;color:var(--texto)}
+.footer-logo{font-family:Anton;font-size:34px;color:var(--texto)}
 .footer-logo span{color:var(--acento)}
 
 #toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,90px);background:#171d29;border:1px solid var(--acento);color:var(--texto);padding:14px 24px;border-radius:999px;font-weight:700;z-index:90;transition:transform .45s cubic-bezier(.2,.9,.3,1.2);box-shadow:0 20px 45px rgba(0,0,0,.55)}

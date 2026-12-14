@@ -70,13 +70,5 @@
   "badge": "Oferta",
   "enlace": "https://meli.la/1pcos6s",
   "foto": "assets/prod_1797290567733.jpg"
- },
- {
-  "badge": "Oferta",
-  "categoria": "Hogar",
-  "enlace": "https://www.mercadolibre.com.ar/",
-  "foto": "assets/ejemplo.jpg",
-  "precio": 39999,
-  "titulo": "Producto de ejemplo — borralo desde el panel"
  }
 ]

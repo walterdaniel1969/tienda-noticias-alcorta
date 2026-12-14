@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DatoYPico · Recomendados</title>
+<meta name="description" content="Productos recomendados, ofertas y merch propio. Comprás en Mercado Libre con envío a todo el país.">
+<meta property="og:title" content="DatoYPico · Recomendados">
+<meta property="og:description" content="Ofertas y productos recomendados, elegidos uno por uno.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">Dato<span>Y</span>Pico</div>
+  <div class="top-sub">Recomendados</div>
+  <button id="btn-favs" class="btn-favs" type="button">♥ <span id="fav-count">0</span></button>
+</header>
+
+<section class="hero">
+  <h1>Lo que recomendamos,<br>sin vueltas.</h1>
+  <p>Ofertas y productos elegidos uno por uno. Comprás en Mercado Libre, con envío a todo el país y compra protegida.</p>
+  <input id="buscador" type="search" placeholder="Buscar un producto…" autocomplete="off">
+</section>
+
+<nav id="categorias" class="categorias"></nav>
+
+<div class="barra">
+  <span id="conteo"></span>
+  <select id="orden">
+    <option value="nuevos">Más nuevos</option>
+    <option value="menor">Precio: menor a mayor</option>
+    <option value="mayor">Precio: mayor a menor</option>
+  </select>
+</div>
+
+<main id="grilla" class="grilla"></main>
+<p id="vacio" class="vacio" hidden>No hay productos para mostrar. Probá con otra búsqueda.</p>
+
+<footer>
+  <p><strong>DatoYPico · Recomendados</strong></p>
+  <p>Los enlaces de compra llevan a Mercado Libre. Los precios pueden variar en la publicación original.</p>
+  <a class="wa" href="https://wa.me/5493465533243" target="_blank" rel="noopener">Consultas por WhatsApp</a>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
